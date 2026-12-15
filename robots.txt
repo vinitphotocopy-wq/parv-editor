@@ -1,0 +1,7 @@
+# robots.txt for Parv Editor Portfolio
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Sitemap location
+Sitemap: https://parvkumarpatel.github.io/sitemap.xml

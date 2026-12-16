@@ -1,0 +1,16 @@
+{
+  "name": "Parv Editor",
+  "short_name": "Parv Editor",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070C18",
+  "theme_color": "#070C18",
+  "icons": [
+    {
+      "src": "f8ec60f7-6249-4066-b0ba-35e69392b45c.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
